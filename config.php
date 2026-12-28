@@ -644,9 +644,9 @@ function productImage(?string $image): string
     return siteLogo();
 }
 
-function storeWhatsAppUrl(string $message = 'Olá! Gostaria de comprar uma homenagem floral na Flora Camily.'): string
+function storeWhatsAppUrl(string $message = 'Gostaria de comprar uma coroa de flores na Flora Camily', ?string $number = null): string
 {
-    return 'https://wa.me/' . WHATSAPP_NUMBER . '?text=' . rawurlencode($message);
+    return 'https://wa.me/' . ($number ?? WHATSAPP_NUMBER) . '?text=' . rawurlencode($message);
 }
 
 function orderStatusOptions(): array

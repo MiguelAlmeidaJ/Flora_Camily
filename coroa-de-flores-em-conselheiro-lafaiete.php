@@ -10,7 +10,7 @@ $seoType = 'website';
 $heroImage = siteHeroImage();
 $heroFallback = siteLogo();
 $seoImage = absoluteUrl($heroImage);
-$pageWhatsAppUrl = storeWhatsAppUrl('Olá! Gostaria de comprar uma coroa de flores na Flora Camily para entrega em Conselheiro Lafaiete!');
+$pageWhatsAppUrl = storeWhatsAppUrl();
 
 $catalogUrl = 'loja';
 $crownOptions = [];

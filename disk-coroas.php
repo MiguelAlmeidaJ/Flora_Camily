@@ -8,7 +8,7 @@ $pageDescription = 'Disk coroas da Flora Camily: escolha sua coroa de flores, pe
 $canonicalUrl = absoluteUrl('/disk-coroas');
 $seoType = 'website';
 
-$whatsappUrl = 'https://wa.me/5532984075039?text=Ol%C3%A1!%20Gostaria%20de%20comprar%20uma%20coroa%20de%20flores%20na%20Flora%20Camily!';
+$whatsappUrl = storeWhatsAppUrl(number: '5532984075039');
 
 $structuredData = [
     [
