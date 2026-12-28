@@ -16,12 +16,13 @@
                 <h6>Navegação</h6>
                 <a href="index.php">Início</a>
                 <a href="loja.php">Catálogo</a>
+                <a href="coroa-de-flores-em-conselheiro-lafaiete">Coroa de flores em Conselheiro Lafaiete</a>
                 <?php if (cartCount() > 0): ?><a href="carrinho.php">Carrinho</a><?php endif; ?>
             </div>
 
             <div class="col-6 col-lg-4">
                 <h6>Atendimento</h6>
-                <a href="<?= e(storeWhatsAppUrl()) ?>" target="_blank" rel="noopener">
+                <a href="<?= e($pageWhatsAppUrl ?? storeWhatsAppUrl()) ?>" target="_blank" rel="noopener">
                     <i class="bi bi-whatsapp me-1"></i> Falar pelo WhatsApp
                 </a>
                 <span class="footer-text small d-block mt-2">
@@ -61,7 +62,7 @@
     <?php endif; ?>
 
     <a
-        href="<?= e(storeWhatsAppUrl()) ?>"
+        href="<?= e($pageWhatsAppUrl ?? storeWhatsAppUrl()) ?>"
         target="_blank"
         rel="noopener"
         class="floating-whatsapp"

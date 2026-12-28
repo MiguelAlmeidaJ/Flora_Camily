@@ -26,6 +26,12 @@ $entries = [
     ['loc' => absoluteUrl('/')],
     ['loc' => absoluteUrl('/loja')],
     [
+        'loc' => absoluteUrl('/coroa-de-flores-em-conselheiro-lafaiete'),
+        'lastmod' => is_file(__DIR__ . '/coroa-de-flores-em-conselheiro-lafaiete.php')
+            ? date('Y-m-d', (int) filemtime(__DIR__ . '/coroa-de-flores-em-conselheiro-lafaiete.php'))
+            : null,
+    ],
+    [
         'loc' => absoluteUrl('/disk-coroas'),
         'lastmod' => is_file(__DIR__ . '/disk-coroas.php')
             ? date('Y-m-d', (int) filemtime(__DIR__ . '/disk-coroas.php'))

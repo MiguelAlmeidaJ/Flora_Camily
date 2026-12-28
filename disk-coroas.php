@@ -380,6 +380,8 @@ require __DIR__ . '/includes/header.php';
                             Se você pesquisou por <strong>disk coroas</strong>, <strong>coroa de flores</strong>,
                             <strong>comprar coroa de flores</strong> ou <strong>entrega de coroa de flores</strong>,
                             este é o canal direto para solicitar sua homenagem floral na Flora Camily.
+                            Conheça também nossa página de
+                            <a href="coroa-de-flores-em-conselheiro-lafaiete">coroa de flores em Conselheiro Lafaiete</a>.
                         </p>
                     </div>
                 </div>

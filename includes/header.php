@@ -290,7 +290,7 @@ if (
                 <?php endforeach; ?>
                 <li class="nav-item"><a class="nav-link" href="index.php#como-funciona">Como funciona</a></li>
                 <li class="nav-item ms-lg-2">
-                    <a class="btn btn-brand" href="<?= e(storeWhatsAppUrl()) ?>" target="_blank" rel="noopener">
+                    <a class="btn btn-brand" href="<?= e($pageWhatsAppUrl ?? storeWhatsAppUrl()) ?>" target="_blank" rel="noopener">
                         <i class="bi bi-whatsapp me-1"></i> Comprar pelo WhatsApp
                     </a>
                 </li>
